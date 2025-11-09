@@ -1,0 +1,82 @@
+.guide-book{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#header-id{
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    color: white;
+    font-size: 48px;
+    margin: 0 , auto;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-image: url("https://cdn.wallpapersafari.com/53/40/e7AvgS.jpg");
+    background-size: cover;
+    border: 6px solid white;
+
+}
+
+.Hotels-div{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    color: #333333;
+    background-color: lightpink;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#Hotels-img{
+    display: block;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 6px solid white;
+}
+
+.End{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background: lightsalmon;
+    color: #2b2839;
+    border-bottom: 6px solid yellow;
+    padding: 20px;
+    border-radius: 10px;
+    width: 800px;
+    gap: 20px;
+}
+
+#end-img{
+    display: block;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 6px solid white;
+}
+
+.Home{
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    margin: 50px;
+    font-size: 24px;
+    color: #333333;
+    background-color: lightgreen;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}

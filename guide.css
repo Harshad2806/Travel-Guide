@@ -1,0 +1,158 @@
+.header{
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    background-image: url("https://www.incredibleindia.gov.in/content/dam/incredible-india/images/trips/maharashtra/chhatrapati-sambhaji-nagar/heritage-highlights-of-chhatrapati-sambhaji-nagar/bibi-ka-maqbara-chhatrapati-sambhaji-nagar-maharashtra-tri-iter-day1.jpg");
+    background-size: cover;
+    height: 600px;
+    font-family: "DM Sans", sans-serif;
+    color: lightgrey;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#header-id{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#h1-id{
+    font-size: 48px;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 5px 10px;
+    margin: 5px 0px 10px 0px;
+    border-radius: 10px;
+}
+
+.middle{
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    margin: 50px;
+    font-size: 20px;
+    color: #333333;
+    background-color: lightblue;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#visit-header{
+    font-size: 36px;
+    margin-top: 10px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif ;
+    background-image: url("https://cdn.wallpapersafari.com/53/40/e7AvgS.jpg");
+    background-size: cover;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-shadow: 0 0 2px #000000;
+}
+
+.Ajanta-div{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    color: #333333;
+    background-color: lightsalmon;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#Ajanta-img{
+    display: block;
+    margin: 20px auto;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 6px solid white;  
+}
+
+.Bibi-div{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    color: #333333;
+    background-color: cornsilk;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#Bibi-img{
+    display: block;
+    margin: 20px auto;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 6px solid wheat;  
+}
+
+.Ellora-div{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    color: #333333;
+    background-color: lightgrey;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#Ellora-img{
+    display: block;
+    margin: 20px auto;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 6px solid lightslategray;  
+}
+
+.Daulatabad-div{
+    margin-top: 30px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    color: #333333;
+    background-color: lightyellow;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#Daulatabad-img{
+    display: block;
+    margin: 20px auto;
+    width: 600px;
+    height: 400px;
+    border-radius: 20px;
+    border: 6px solid khaki;  
+}
+
+.body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.end{
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    margin: 50px;
+    font-size: 24px;
+    color: #333333;
+    background-color: lightgreen;
+    background-size: cover;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
